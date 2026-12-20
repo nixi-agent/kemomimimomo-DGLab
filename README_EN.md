@@ -60,4 +60,4 @@ Pull Requests and Issues are welcome to help improve the project.
 
 ## License
 
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0) — MIT-style terms for everyone except Anthropic, PBC and its affiliates. See [LICENSE](LICENSE).
